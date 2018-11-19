@@ -1,9 +1,9 @@
 # NodePHS
 
-Simples nó sensor para uso educacional e em projetos de IoT e WSN.
+Simples nó sensor para aplicações em IoT e WSN, testes de protocolos e usos educacionais.
 - Utiliza Arduino nano e módulo de rádio nRF24l01+
-![](https://pt.overleaf.com/project/5be5cdfe2b4b4e052e330d64/file/5bec59b4c7eea31291e77a0a)
 
+![](https://photos.google.com/share/AF1QipNymMXFiC24smA-9IPtNiwVDDSznidcQlXciE7vK1r1QJqasXjolwhxcogIivNUBA/photo/AF1QipO17F6nt-LSSZc2rN3BFlOzra_kJGqTfw4cMrhE?key=SVFsM0taY1BIbmFxTTFCYlp3UEdZTTNEeVF4eUJn&hl=pt-BR)
 
 Shield no link
 https://easyeda.com/phsabo/nano-nrf24
