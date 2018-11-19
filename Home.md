@@ -22,14 +22,21 @@ Shield no link
 https://easyeda.com/phsabo/nano-nrf24
 
 <img src='https://lh3.googleusercontent.com/YoQYsfEZjHcZI0qzd356ibmy-FBftSWUSOdWD8dlK3fyz8mNV8fCMi3tEeVfpafUJCQOpwAqzzVXwoCJjCBq_g4-t4p8GjbhQzkPf9kUY5-q6qkJOFLuoAFZBfS5SaExdtLbcXaRuQ=w2400' width="250"><img src='https://lh3.googleusercontent.com/_hWFqgI6pMc91vwMz5_Bi7aPwStaCp3isTfhcXw98yaTBR2UAoDydXmXtzbUMBNKslaTAoeRqp2r4EAwximDQ9oOHlV1DBJk2o0Rt2tZnrKWd49H2DGuNU0sXAmGgcEGFQdUT8wZVw=w2400' width="250">
+
 PCB
 
 <img src='https://lh3.googleusercontent.com/q5X3u5aKVPCRGmnR8Am3STUc0p-VLp4Jw_zQ3FwtSXdz4cmcrnVQIWNXsebQF1o0iSh2zVnUrXfKebH8sFRAlDXHKEv7d7M94hlsm-3Tk16fZo1Cm5c-kfXP3N0nbVJCywSqstOU-Q=w2400' width="400">
+
 PCB
 
 <img src='https://lh3.googleusercontent.com/FFzgV5a4S_VZNw8kA_4Y3r5mCcMhD5vGZ0nwVNK-s52XhjFqVHzugIOib02sNPCMT1iootj8MaxVusE8mUyZXwM5F2xR-GuThok4SQPQ5DJvRj2slLizRNNQLcRg4NQvcFIzwzMZlA=w2400' width="250" >
+
 Nó montado
 
 <img src='https://lh3.googleusercontent.com/-PWDcfUNX18hjcV2NHcgeyk7OdF6xI_Im6QH9TYWuxghEezylQ_gXIykoNJb2gBpn-Bpa8qKpiCTQZyq9op7q67SPEAsuzqGyw6Pxc1te013IRwLYP3deE2osvDOo66kl_iyL3_JEg=w2400' width="250" >
+
 Nó montado
 
+Biblioteca para comunicação:
+
+https://github.com/nRF24/RF24
