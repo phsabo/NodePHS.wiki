@@ -15,7 +15,9 @@ Simples nó sensor para aplicações em IoT e WSN, testes de protocolos e usos e
 |7 | MISO | digital 12 | rpi-miso | (21) |
 |8 | IRQ | - | - | - |
 
-PCB pronto para uso do Nó, necessário regulador de tensão de 3,3v
+Caso utilize alimentação de 3,3v do arduino Nano, devido à baixa corrente, coloque um capacitor na alimentação do nRF24, utilize 250kbps de velocidade e potência mínima de transmissão.
+
+PCB pronto para uso do Nó, necessário regulador de tensão de 3,3v (ams1117 3.3)
 Shield no link
 https://easyeda.com/phsabo/nano-nrf24
 
